@@ -1,8 +1,8 @@
 <svg width="900" height="90" viewBox="0 0 900 90" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="footBg" x1="0" y1="0" x2="900" y2="90" gradientUnits="userSpaceOnUse">
-      <stop offset="0%"   stop-color="#0C1220"/>
-      <stop offset="100%" stop-color="#060A12"/>
+      <stop offset="0%"   stop-color="#000000"/>
+      <stop offset="100%" stop-color="#000000"/>
     </linearGradient>
     <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%"   stop-color="#00D4FF" stop-opacity="0"/>

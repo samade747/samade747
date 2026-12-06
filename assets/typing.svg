@@ -1,8 +1,8 @@
 <svg width="820" height="58" viewBox="0 0 820 58" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="tbg" x1="0" y1="0" x2="820" y2="58" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#060A12"/>
-      <stop offset="100%" stop-color="#0C1220"/>
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#000000"/>
     </linearGradient>
     <linearGradient id="tline" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%"   stop-color="#00D4FF" stop-opacity="0"/>
@@ -31,25 +31,27 @@
       50%       { opacity: 0; }
     }
 
-    /* 8 lines × 3 s each = 24 s total cycle
-       Each line is visible 2–11 % of 24 s (≈ 0.48 s–2.64 s)
-       Fade in 2 %, hold 9 %, fade out 1.5 %, invisible rest */
+    /* 10 lines × 2.4 s each = 24 s total cycle
+       Each line is visible ~1–8 % of its 10 % slot
+       Fade in, hold, fade out, invisible rest */
     @keyframes cycle {
       0%          { opacity: 0; }
-      2%          { opacity: 1; }
-      11%         { opacity: 1; }
-      12.5%       { opacity: 0; }
-      13%, 100%   { opacity: 0; }
+      1%          { opacity: 1; }
+      8%          { opacity: 1; }
+      9.5%        { opacity: 0; }
+      10%, 100%   { opacity: 0; }
     }
 
-    .l1 { animation: cycle 24s  0s   infinite; }
-    .l2 { animation: cycle 24s -21s  infinite; }
-    .l3 { animation: cycle 24s -18s  infinite; }
-    .l4 { animation: cycle 24s -15s  infinite; }
-    .l5 { animation: cycle 24s -12s  infinite; }
-    .l6 { animation: cycle 24s  -9s  infinite; }
-    .l7 { animation: cycle 24s  -6s  infinite; }
-    .l8 { animation: cycle 24s  -3s  infinite; }
+    .l1  { animation: cycle 24s    0s  infinite; }
+    .l2  { animation: cycle 24s -21.6s infinite; }
+    .l3  { animation: cycle 24s -19.2s infinite; }
+    .l4  { animation: cycle 24s -16.8s infinite; }
+    .l5  { animation: cycle 24s -14.4s infinite; }
+    .l6  { animation: cycle 24s -12.0s infinite; }
+    .l7  { animation: cycle 24s  -9.6s infinite; }
+    .l8  { animation: cycle 24s  -7.2s infinite; }
+    .l9  { animation: cycle 24s  -4.8s infinite; }
+    .l10 { animation: cycle 24s  -2.4s infinite; }
   </style>
 
   <!-- Background -->
@@ -96,6 +98,16 @@
   <!-- LINE 8 -->
   <text class="tline l8" x="400" y="29">
     <tspan class="prefix">▸ </tspan>Turing-Vetted Lead Engineer | Top 1% Global Developers
+  </text>
+
+  <!-- LINE 9 -->
+  <text class="tline l9" x="400" y="29">
+    <tspan class="prefix">▸ </tspan>AI Voice Calling Agent Developer | Vapi | Retell AI | Twilio
+  </text>
+
+  <!-- LINE 10 -->
+  <text class="tline l10" x="400" y="29">
+    <tspan class="prefix">▸ </tspan>MCP Tools &amp; Server Developer | Model Context Protocol | SEO/GEO
   </text>
 
   <!-- Blinking cursor (always visible, sits after the text visually) -->

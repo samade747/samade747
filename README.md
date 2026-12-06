@@ -2,13 +2,13 @@
 
 <!-- LOCAL BANNER — stored in repo, always loads, no external dependency -->
 <a href="https://www.aiagentixz.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://raw.githubusercontent.com/samade747/samade747/main/assets/banner.svg" width="100%" alt="Abdul Samad — Senior Full-Stack Developer and AI Engineer | MERN Stack | Next.js | OpenAI | Pakistan"/>
+  <img src="https://raw.githubusercontent.com/samade747/samade747/main/assets/banner.svg" width="100%" alt="Abdul Samad — Senior Full-Stack Developer and AI Engineer | AI Agents Development | AI Voice Calling Agents | MCP Tools Developer | MERN Stack | Next.js | OpenAI | Pakistan"/>
 </a>
 
 <br/><br/>
 
 <!-- ANIMATED TYPING — self-hosted SVG, always loads, no external dependency -->
-<img src="https://raw.githubusercontent.com/samade747/samade747/main/assets/typing.svg" width="820" alt="Abdul Samad services: AI Agents Developer, AI Chatbot Developer, Full-Stack Developer, Mobile App Developer (React Native, Flutter, iOS & Android), MERN Stack, Next.js, OpenAI Agents SDK, Pakistan"/>
+<img src="https://raw.githubusercontent.com/samade747/samade747/main/assets/typing.svg" width="820" alt="Abdul Samad services: AI Agents Developer, AI Voice Calling Agent Developer, MCP (Model Context Protocol) Tools Developer, AI Chatbot Developer, Full-Stack Developer, Mobile App Developer (React Native, Flutter, iOS & Android), MERN Stack, Next.js, OpenAI Agents SDK, Pakistan"/>
 
 <br/><br/>
 
@@ -58,19 +58,23 @@
 
 ---
 
-## Samad — Senior Full-Stack Developer & AI Engineer | Pakistan 🇵🇰
+## Samad — Fractional CTO · Senior Full-Stack Developer & AI Engineer | Pakistan 🇵🇰
 
-**Abdul Samad** is a **Senior Full-Stack Developer and AI Engineer** from **Karachi, Pakistan** with **5+ years of professional experience** building scalable web applications, production-grade AI systems, and enterprise automation platforms. Founder of <a href="https://www.aiagentixz.com/" target="_blank" rel="noopener noreferrer"><strong>AI Agentixz</strong></a> — a USA-based AI Chatbot, Web & App Development, and Automation Agency.
+**Abdul Samad** is a **Fractional CTO, Senior Full-Stack Developer, and AI Engineer** from **Karachi, Pakistan** with **5+ years of professional experience** — architecting technology strategy, building scalable web applications, **AI agents for business**, **AI voice calling agents**, **MCP (Model Context Protocol) tools/servers**, and enterprise automation platforms end-to-end. Founder & CTO of <a href="https://www.aiagentixz.com/" target="_blank" rel="noopener noreferrer"><strong>AI Agentixz</strong></a> — a USA-based AI Agents, Voice AI, Chatbot, Web & App Development, and Automation Agency.
 
-Currently serving as a **Lead Full-Stack Engineer at** <a href="https://www.turing.com/" target="_blank" rel="noopener noreferrer"><strong>Turing</strong></a> (Silicon Valley) — connecting the world's top 1% of pre-vetted engineers with leading U.S. tech companies. **2+ years specialized** in LLM/AI applications and **AI agents development**: OpenAI GPT-4o, Gemini, Claude, OpenAI Agents SDK, LangGraph, LangChain, RAG pipelines, vector databases, and autonomous multi-agent systems.
+Currently serving as a **Lead Full-Stack Engineer at** <a href="https://www.turing.com/" target="_blank" rel="noopener noreferrer"><strong>Turing</strong></a> (Silicon Valley) — connecting the world's top 1% of pre-vetted engineers with leading U.S. tech companies. Works with founders and startups as a **Fractional CTO / Technical Co-Founder**: tech stack decisions, system architecture, AI strategy, engineering-team leadership, vendor evaluation, and roadmap ownership — on top of **2+ years specialized** hands-on experience in LLM/AI applications, **AI agents development for business automation**, **AI voice calling agents** (inbound/outbound call automation), and **MCP server/tools development**: OpenAI GPT-4o, Gemini, Claude, OpenAI Agents SDK, LangGraph, LangChain, Model Context Protocol (MCP), RAG pipelines, vector databases, and autonomous multi-agent systems.
 
 ```
-🏆  Role        →  Lead Full-Stack Engineer @ Turing (Silicon Valley, USA)
+🏆  Role        →  Fractional CTO · Lead Full-Stack Engineer @ Turing (Silicon Valley, USA)
+🧭  CTO Scope   →  Tech Strategy · System Architecture · AI Roadmap · Team Leadership · Vendor Evaluation
 🤖  AI Stack    →  OpenAI · Gemini · Claude · AI Agents SDK · LangGraph · CrewAI · RAG · Pinecone
+🎙️  Voice AI    →  Vapi · Retell AI · Bland AI · Twilio · ElevenLabs · Deepgram
+🔌  MCP Tools   →  Model Context Protocol Servers · Custom MCP Tools · Claude/GPT Tool Integrations
 🌐  Web Stack   →  MERN · Next.js 14/15 · TypeScript · Python · FastAPI · Node.js
 ☁️  DevOps      →  AWS · GCP · Docker · Kubernetes · GitHub Actions · CI/CD
+🔎  SEO/GEO/GSO →  Technical SEO · Generative Engine Optimization · Structured Data for AI Search
 📍  Location    →  Karachi, Pakistan — Remote-First · Available Worldwide
-💼  Open For    →  Freelance · Remote Contracts · AI Consulting · Full-Time Remote
+💼  Open For    →  Fractional CTO · Freelance · Remote Contracts · AI Consulting · Full-Time Remote
 🌍  Clients     →  USA · UK · Canada · Australia · UAE · Europe · Worldwide
 ⏰  Timezone    →  PKT (UTC+5) — Flexible hours for all global timezones
 ```
@@ -92,11 +96,16 @@ Currently serving as a **Lead Full-Stack Engineer at** <a href="https://www.turi
   - [7. LLM Integration & AI Engineering](#-service-7--llm-integration--ai-engineering)
   - [8. E-Commerce Development](#-service-8--e-commerce-development)
   - [9. Admin Dashboards & SaaS Backends](#-service-9--admin-dashboards--saas-backends)
+  - [10. AI Voice Calling Agents](#-service-10--ai-voice-calling-agents-voice-ai--ivr-automation)
+  - [11. MCP (Model Context Protocol) Tools Development](#-service-11--mcp-model-context-protocol-tools--server-development)
+  - [12. SEO, GEO & GSO (AI Search Optimization)](#-service-12--seo-geo--gso-ai-search--generative-engine-optimization)
+  - [13. Fractional CTO & Technical Advisory](#-service-13--fractional-cto--technical-advisory)
 - [🛠️ Full Technical Stack](#️-full-technical-stack)
 - [🚀 Featured Projects](#-featured-projects)
 - [💡 Why Work With Me](#-why-work-with-abdul-samad)
 - [🏆 Certifications & Background](#-certifications--professional-background)
 - [📊 GitHub Stats & Activity](#-github-stats--activity)
+- [❓ FAQ — AI Agents, Voice AI & MCP Development](#-faq--ai-agents-voice-ai--mcp-development)
 - [🌐 Find Me & Hire Me](#-find-me--hire-me)
 
 </details>
@@ -300,6 +309,83 @@ Custom admin panels, analytics dashboards, multi-tenant SaaS backends, and inter
 
 ---
 
+### 🎙️ Service 10 — AI Voice Calling Agents (Voice AI & IVR Automation)
+
+Build and deploy **AI voice calling agents** that handle real inbound and outbound phone calls for businesses — sales outreach, appointment booking, lead qualification, customer support, and order confirmations — with natural, low-latency conversation and full CRM integration.
+
+**What you get:**
+- Outbound AI calling agents: cold outreach, lead follow-up, appointment reminders, payment reminders
+- Inbound AI voice agents: 24/7 support lines, call routing, FAQ handling, order status lookups
+- Natural, human-like voice with real-time speech-to-text and text-to-speech
+- Call intent detection, sentiment analysis, and automatic call summarization/transcription
+- Calendar booking integration: Google Calendar · Calendly · Cal.com
+- CRM auto-logging: HubSpot · Salesforce · GoHighLevel · Pipedrive
+- Multi-language voice agents (English, Urdu, Arabic, Spanish, and more)
+- Call analytics dashboard: call volume, conversion rate, drop-off points, sentiment trends
+- Human handoff/escalation to a live agent on request or detected frustration
+- Compliance-ready call recording, consent prompts, and DNC list handling
+
+`Vapi` · `Retell AI` · `Bland AI` · `Twilio Voice` · `ElevenLabs` · `Deepgram` · `OpenAI Realtime API` · `FastAPI` · `WebRTC`
+
+---
+
+### 🔌 Service 11 — MCP (Model Context Protocol) Tools & Server Development
+
+Design and build **custom MCP servers and MCP tools** that connect AI models (Claude, GPT, Gemini) to your real business systems — databases, internal APIs, SaaS platforms, and file systems — so AI agents can safely read and act on live business data instead of static context.
+
+**What you get:**
+- Custom MCP server development (Python/TypeScript SDKs) exposing tools, resources, and prompts
+- MCP tool design for business workflows: CRM lookups, inventory checks, order creation, report generation
+- Secure authentication and scoped permissions for MCP tool access (OAuth, API keys, role-based access)
+- Integration of MCP servers with Claude Desktop, Claude Code, Cursor, and custom agent runtimes
+- Multi-tool MCP servers with structured JSON schemas for reliable model tool-calling
+- MCP server deployment: local stdio servers, remote HTTP/SSE servers, Dockerized MCP services
+- Bridging existing REST/GraphQL APIs and internal databases into MCP-compatible tools
+- MCP server testing, logging, and observability for production reliability
+- Documentation and onboarding so your team can extend tools independently
+
+`Model Context Protocol (MCP)` · `Python` · `TypeScript` · `Claude` · `OpenAI` · `FastAPI` · `Node.js` · `Docker`
+
+---
+
+### 🔎 Service 12 — SEO, GEO & GSO (AI Search & Generative Engine Optimization)
+
+Full-spectrum visibility strategy covering traditional **SEO** (Google/Bing rankings), **GEO** (Generative Engine Optimization — getting cited by ChatGPT, Perplexity, Google AI Overviews, and Claude), and **GSO** (Generative Search Optimization) so your business, agents, and content get found and recommended by both search engines and AI answer engines.
+
+**What you get:**
+- Technical SEO audits: Core Web Vitals, crawlability, indexation, site speed
+- On-page SEO: semantic HTML, structured data (JSON-LD/Schema.org), metadata, internal linking
+- Content structured for AI citation: clear direct-answer formatting, FAQ schema, entity-rich copy
+- GEO strategy: optimizing content so LLM-powered answer engines quote and cite your pages/brand
+- Keyword & topical authority research for both search engines and AI knowledge bases
+- Sitemap.xml, robots.txt, and llm.txt configuration for crawler and AI-agent accessibility
+- Local SEO and Google Business Profile optimization for service-based businesses
+- Backlink and digital PR strategy to strengthen domain authority and AI source trust
+- SEO/GEO performance tracking: rankings, AI-citation monitoring, organic traffic, conversions
+
+`Technical SEO` · `Schema.org / JSON-LD` · `GEO` · `GSO` · `Google Search Console` · `Ahrefs` · `Semrush` · `Core Web Vitals`
+
+---
+
+### 🧭 Service 13 — Fractional CTO & Technical Advisory
+
+Embed as a **Fractional CTO / Technical Co-Founder** for startups and growing businesses that need senior technical leadership without a full-time hire — technology strategy, architecture decisions, AI roadmap, and engineering execution, all owned end-to-end.
+
+**What you get:**
+- Technology & AI strategy aligned to business goals, budget, and timeline
+- System architecture design and review: scalability, security, and cost-efficiency trade-offs
+- Build vs. buy decisions and vendor/tool evaluation (AI platforms, cloud providers, SaaS tools)
+- Engineering team structuring, hiring guidance, and developer onboarding/mentorship
+- Code quality standards, CI/CD process setup, and technical debt remediation planning
+- AI adoption roadmap: where AI agents, voice AI, and automation create real ROI in your business
+- Investor/stakeholder-ready technical documentation and due-diligence support
+- Sprint planning, delivery oversight, and technical risk management
+- On-call technical decision-making for fast-moving product and engineering calls
+
+`Technical Strategy` · `System Architecture` · `AI Roadmap` · `Engineering Leadership` · `Due Diligence` · `Cost Optimization`
+
+---
+
 ## 🛠️ Full Technical Stack
 
 ### 🖥️ Frontend Development
@@ -349,6 +435,23 @@ Custom admin panels, analytics dashboards, multi-tenant SaaS backends, and inter
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logoColor=white" alt="LangGraph Agent Orchestration"/>
 <img src="https://img.shields.io/badge/CrewAI-FF6B35?style=flat-square&logoColor=white" alt="CrewAI Multi-Agent Framework"/>
 <img src="https://img.shields.io/badge/AutoGen-00A2FF?style=flat-square&logoColor=white" alt="Microsoft AutoGen Multi-Agent Framework"/>
+<img src="https://img.shields.io/badge/MCP_%E2%80%94_Model_Context_Protocol-412991?style=flat-square&logoColor=white" alt="Model Context Protocol MCP Tools and Servers"/>
+
+### 🎙️ Voice AI & Conversational Calling
+<img src="https://img.shields.io/badge/Vapi-00D9FF?style=flat-square&logoColor=white" alt="Vapi AI Voice Agents"/>
+<img src="https://img.shields.io/badge/Retell_AI-FF6B35?style=flat-square&logoColor=white" alt="Retell AI Voice Agents"/>
+<img src="https://img.shields.io/badge/Bland_AI-000000?style=flat-square&logoColor=white" alt="Bland AI Voice Calling Agents"/>
+<a href="https://www.twilio.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Twilio_Voice-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="Twilio Voice API"/></a>
+<img src="https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logoColor=white" alt="ElevenLabs Text to Speech"/>
+<img src="https://img.shields.io/badge/Deepgram-13EF93?style=flat-square&logoColor=black" alt="Deepgram Speech to Text"/>
+<img src="https://img.shields.io/badge/OpenAI_Realtime_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Realtime Voice API"/>
+
+### 🔎 SEO · GEO · GSO (Search & AI Visibility)
+<img src="https://img.shields.io/badge/Technical_SEO-00D9FF?style=flat-square&logoColor=white" alt="Technical SEO"/>
+<img src="https://img.shields.io/badge/Schema.org_%2F_JSON--LD-FF6B35?style=flat-square&logoColor=white" alt="Schema.org JSON-LD Structured Data"/>
+<img src="https://img.shields.io/badge/GEO_%E2%80%94_Generative_Engine_Optimization-412991?style=flat-square&logoColor=white" alt="Generative Engine Optimization GEO for AI search engines"/>
+<img src="https://img.shields.io/badge/GSO_%E2%80%94_Generative_Search_Optimization-7C3AED?style=flat-square&logoColor=white" alt="Generative Search Optimization GSO"/>
+<img src="https://img.shields.io/badge/Core_Web_Vitals-4285F4?style=flat-square&logo=google&logoColor=white" alt="Core Web Vitals Google Ranking Signals"/>
 
 ### 📱 Mobile App Development
 <a href="https://reactnative.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/></a>
@@ -473,22 +576,22 @@ Custom admin panels, analytics dashboards, multi-tenant SaaS backends, and inter
 <div align="center">
 
 <a href="https://github.com/samade747" target="_blank" rel="noopener noreferrer">
-  <img src="https://github-readme-stats.vercel.app/api?username=samade747&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&show=reviews,prs_merged,discussions_answered" height="175" alt="Abdul Samad GitHub Stats — total commits PRs issues stars contributions 2024 2025"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=samade747&show_icons=true&theme=tokyonight&hide_border=true&bg_color=000000&include_all_commits=true&count_private=true&rank_icon=github&show=reviews,prs_merged,discussions_answered" height="175" alt="Abdul Samad GitHub Stats — total commits PRs issues stars contributions 2024 2025"/>
 </a>
 <a href="https://github.com/samade747?tab=repositories" target="_blank" rel="noopener noreferrer">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samade747&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="175" alt="Abdul Samad most used programming languages TypeScript JavaScript Python"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samade747&layout=compact&theme=tokyonight&hide_border=true&bg_color=000000&langs_count=8" height="175" alt="Abdul Samad most used programming languages TypeScript JavaScript Python"/>
 </a>
 
 <br/>
 
 <a href="https://github.com/samade747" target="_blank" rel="noopener noreferrer">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=samade747&theme=tokyonight&hide_border=true&ring=00D9FF&fire=FF6B35&currStreakLabel=00D9FF&sideLabels=888888&dates=555555" alt="Abdul Samad GitHub streak stats — daily contribution streak longest streak current streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=samade747&theme=tokyonight&hide_border=true&background=000000&ring=00D9FF&fire=FF6B35&currStreakLabel=00D9FF&sideLabels=888888&dates=555555" alt="Abdul Samad GitHub streak stats — daily contribution streak longest streak current streak"/>
 </a>
 
 <br/>
 
 <a href="https://github.com/samade747" target="_blank" rel="noopener noreferrer">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samade747&theme=tokyo-night&bg_color=1a1b27&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&area_color=00D9FF&hide_border=true" width="100%" alt="Abdul Samad GitHub contribution activity graph 2024 2025 — daily commits pushes"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samade747&theme=tokyo-night&bg_color=000000&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&area_color=00D9FF&hide_border=true" width="100%" alt="Abdul Samad GitHub contribution activity graph 2024 2025 — daily commits pushes"/>
 </a>
 
 <br/>
@@ -498,6 +601,46 @@ Custom admin panels, analytics dashboards, multi-tenant SaaS backends, and inter
 </a>
 
 </div>
+
+---
+
+## ❓ FAQ — AI Agents, Voice AI & MCP Development
+
+<details>
+<summary><strong>Who is the best AI agents developer for business automation?</strong></summary>
+<br/>
+Abdul Samad is a Senior Full-Stack Developer and AI Engineer (Turing Top 1%) who designs and ships production-grade AI agents for business — multi-agent systems, AI voice calling agents, and MCP tool integrations — not demos. Based in Karachi, Pakistan, working remotely with clients across the USA, UK, Canada, Australia, UAE, and Europe.
+</details>
+
+<details>
+<summary><strong>What is an AI voice calling agent and can it be built for my business?</strong></summary>
+<br/>
+An AI voice calling agent is a software agent that makes or receives real phone calls, understands speech in real time, and carries a natural conversation to book appointments, qualify leads, give support, or confirm orders — then logs the result to your CRM. Yes — these are built using Vapi, Retell AI, Bland AI, Twilio Voice, ElevenLabs, and the OpenAI Realtime API, for inbound and outbound use cases, in English, Urdu, Arabic, and other languages. See <a href="#-service-10--ai-voice-calling-agents-voice-ai--ivr-automation">Service 10</a>.
+</details>
+
+<details>
+<summary><strong>What is MCP (Model Context Protocol) and why does a business need MCP tools?</strong></summary>
+<br/>
+MCP (Model Context Protocol) is an open standard that lets AI models like Claude and GPT securely call real tools and read real data — your database, CRM, internal APIs — instead of relying only on static context. A custom MCP server turns your business systems into tools an AI agent can safely use to look up information or take action. See <a href="#-service-11--mcp-model-context-protocol-tools--server-development">Service 11</a>.
+</details>
+
+<details>
+<summary><strong>What is the difference between SEO, GEO, and GSO?</strong></summary>
+<br/>
+<strong>SEO</strong> (Search Engine Optimization) ranks a site in Google/Bing search results. <strong>GEO</strong> (Generative Engine Optimization) structures content so AI answer engines — ChatGPT, Perplexity, Google AI Overviews, Claude — cite and recommend it directly in generated answers. <strong>GSO</strong> (Generative Search Optimization) is the broader discipline of optimizing for AI-driven search experiences overall. A modern visibility strategy needs all three. See <a href="#-service-12--seo-geo--gso-ai-search--generative-engine-optimization">Service 12</a>.
+</details>
+
+<details>
+<summary><strong>Does Abdul Samad build multi-agent AI systems using MCP, LangGraph, or CrewAI?</strong></summary>
+<br/>
+Yes. Multi-agent orchestration (supervisor/worker patterns, tool use, ReAct, Plan-and-Execute), MCP-based tool integration, and agent memory are all part of the AI Agents Development service — built with OpenAI Agents SDK, LangGraph, CrewAI, AutoGen, and the Model Context Protocol. See <a href="#-service-2--ai-agents-development-autonomous--multi-agent-systems">Service 2</a>.
+</details>
+
+<details>
+<summary><strong>How can I hire Abdul Samad for AI agents, voice AI, or MCP development?</strong></summary>
+<br/>
+Reach out via <a href="mailto:samad.e747@gmail.com">email</a>, <a href="https://api.whatsapp.com/send/?phone=923328222026" target="_blank" rel="noopener noreferrer">WhatsApp</a>, <a href="https://www.upwork.com/freelancers/~013ca939a5fad1c365" target="_blank" rel="noopener noreferrer">Upwork</a>, or <a href="https://www.aiagentixz.com/" target="_blank" rel="noopener noreferrer">aiagentixz.com</a> to start a project.
+</details>
 
 ---
 

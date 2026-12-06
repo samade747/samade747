@@ -637,6 +637,12 @@ Yes. Multi-agent orchestration (supervisor/worker patterns, tool use, ReAct, Pla
 </details>
 
 <details>
+<summary><strong>Does Abdul Samad work as a Fractional CTO or Technical Co-Founder?</strong></summary>
+<br/>
+Yes. Abdul Samad embeds as a Fractional CTO / Technical Co-Founder for startups and growing businesses — owning technology and AI strategy, system architecture decisions, vendor/tool evaluation, engineering team leadership, and delivery oversight, without the cost of a full-time executive hire. See <a href="#-service-13--fractional-cto--technical-advisory">Service 13</a>.
+</details>
+
+<details>
 <summary><strong>How can I hire Abdul Samad for AI agents, voice AI, or MCP development?</strong></summary>
 <br/>
 Reach out via <a href="mailto:samad.e747@gmail.com">email</a>, <a href="https://api.whatsapp.com/send/?phone=923328222026" target="_blank" rel="noopener noreferrer">WhatsApp</a>, <a href="https://www.upwork.com/freelancers/~013ca939a5fad1c365" target="_blank" rel="noopener noreferrer">Upwork</a>, or <a href="https://www.aiagentixz.com/" target="_blank" rel="noopener noreferrer">aiagentixz.com</a> to start a project.

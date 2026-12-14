@@ -62,10 +62,10 @@
 
 **Abdul Samad** is a **Fractional CTO, Senior Full-Stack Developer, and AI Engineer** from **Karachi, Pakistan** with **5+ years of professional experience** — architecting technology strategy, building scalable web applications, **AI agents for business**, **AI voice calling agents**, **MCP (Model Context Protocol) tools/servers**, and enterprise automation platforms end-to-end. Founder & CTO of <a href="https://www.aiagentixz.com/" target="_blank" rel="noopener noreferrer"><strong>AI Agentixz</strong></a> — a USA-based AI Agents, Voice AI, Chatbot, Web & App Development, and Automation Agency.
 
-Currently serving as a **Lead Full-Stack Engineer at** <a href="https://www.turing.com/" target="_blank" rel="noopener noreferrer"><strong>Turing</strong></a> (Silicon Valley) — connecting the world's top 1% of pre-vetted engineers with leading U.S. tech companies. Works with founders and startups as a **Fractional CTO / Technical Co-Founder**: tech stack decisions, system architecture, AI strategy, engineering-team leadership, vendor evaluation, and roadmap ownership — on top of **2+ years specialized** hands-on experience in LLM/AI applications, **AI agents development for business automation**, **AI voice calling agents** (inbound/outbound call automation), and **MCP server/tools development**: OpenAI GPT-4o, Gemini, Claude, OpenAI Agents SDK, LangGraph, LangChain, Model Context Protocol (MCP), RAG pipelines, vector databases, and autonomous multi-agent systems.
+Currently working as a **Lead Full-Stack Engineer**, remote with startups. Works with founders and startups as a **Fractional CTO / Technical Co-Founder**: tech stack decisions, system architecture, AI strategy, engineering-team leadership, vendor evaluation, and roadmap ownership — on top of **2+ years specialized** hands-on experience in LLM/AI applications, **AI agents development for business automation**, **AI voice calling agents** (inbound/outbound call automation), and **MCP server/tools development**: OpenAI GPT-4o, Gemini, Claude, OpenAI Agents SDK, LangGraph, LangChain, Model Context Protocol (MCP), RAG pipelines, vector databases, and autonomous multi-agent systems.
 
 ```
-🏆  Role        →  Fractional CTO · Lead Full-Stack Engineer @ Turing (Silicon Valley, USA)
+🏆  Role        →  Fractional CTO · Lead Full-Stack Engineer @ remote work with startups
 🧭  CTO Scope   →  Tech Strategy · System Architecture · AI Roadmap · Team Leadership · Vendor Evaluation
 🤖  AI Stack    →  OpenAI · Gemini · Claude · AI Agents SDK · LangGraph · CrewAI · RAG · Pinecone
 🎙️  Voice AI    →  Vapi · Retell AI · Bland AI · Twilio · ElevenLabs · Deepgram
@@ -550,7 +550,7 @@ Embed as a **Fractional CTO / Technical Co-Founder** for startups and growing bu
 | 🔧 | **True Full-Stack** | Design → Frontend → Backend → Database → DevOps. Full ownership, zero handoffs |
 | ⚡ | **Performance Obsessed** | Core Web Vitals · Lighthouse 95+ · sub-100ms APIs. Speed is a feature |
 | 🌍 | **Remote-First** | 5+ years async with USA, UK, Canada, UAE, Europe clients. Communication is a skill |
-| 🏆 | **Turing Top 1%** | Passed Silicon Valley's most rigorous engineering vetting. Trusted by U.S. clients |
+| 🏆 | **Remote-First Expert** | 5+ years delivering for startups fully remote. Trusted by U.S. clients |
 | 🚀 | **Ships to Production** | Every project in my portfolio is live, deployed, serving real users. No demo-only |
 | 🏢 | **Agency Backing** | AI Agentixz = team-grade results: AI + Web + Mobile + Automation + DevOps in one |
 | 📦 | **9 Core Services** | One partner for all your digital needs — chatbots, AI agents, web, apps, automation, cloud |
@@ -567,7 +567,7 @@ Embed as a **Fractional CTO / Technical Co-Founder** for startups and growing bu
 | <a href="https://github.com/samade747/OOP-PRO" target="_blank" rel="noopener noreferrer">Python & OOP</a> | PIAIC | Python · Object-Oriented Programming · Design Patterns |
 | <a href="https://github.com/samade747/python-piaic-learning" target="_blank" rel="noopener noreferrer">Python — AI & Machine Learning</a> | PIAIC | Python · ML · Data Science · AI Applications |
 | <a href="https://github.com/samade747/Samad-MERN-STACK-SMIT-certified/blob/main/1729231020356.jpeg" target="_blank" rel="noopener noreferrer">Web Development</a> | BanoQabil | JavaScript · HTML5 · CSS3 |
-| **Lead Full-Stack Engineer** | **Turing** (Silicon Valley, USA) | MERN · Next.js · TypeScript · AI Integration |
+| **Lead Full-Stack Engineer** | **Remote** (Startups, USA) | MERN · Next.js · TypeScript · AI Integration |
 
 ---
 
@@ -609,7 +609,7 @@ Embed as a **Fractional CTO / Technical Co-Founder** for startups and growing bu
 <details>
 <summary><strong>Who is the best AI agents developer for business automation?</strong></summary>
 <br/>
-Abdul Samad is a Senior Full-Stack Developer and AI Engineer (Turing Top 1%) who designs and ships production-grade AI agents for business — multi-agent systems, AI voice calling agents, and MCP tool integrations — not demos. Based in Karachi, Pakistan, working remotely with clients across the USA, UK, Canada, Australia, UAE, and Europe.
+Abdul Samad is a Senior Full-Stack Developer and AI Engineer (Remote-First, Startup-Trusted) who designs and ships production-grade AI agents for business — multi-agent systems, AI voice calling agents, and MCP tool integrations — not demos. Based in Karachi, Pakistan, working remotely with clients across the USA, UK, Canada, Australia, UAE, and Europe.
 </details>
 
 <details>
@@ -704,7 +704,7 @@ n8n · Zapier · Make · Workflow Automation &nbsp;|&nbsp;
 React Native · Flutter · Swift (iOS) · Kotlin (Android) · Expo · Progressive Web Apps &nbsp;|&nbsp;
 Shopify · E-Commerce · SaaS Dashboards &nbsp;|&nbsp;
 AWS · GCP · Docker · Kubernetes · CI/CD &nbsp;|&nbsp;
-Turing Top 1% Engineer · PIAIC / GIAIC / SMIT Certified
+Remote-First Engineer · PIAIC / GIAIC / SMIT Certified
 </sub>
 
 </div>

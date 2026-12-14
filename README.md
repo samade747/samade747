@@ -65,7 +65,7 @@
 Currently working as a **Lead Full-Stack Engineer**, remote with startups. Works with founders and startups as a **Fractional CTO / Technical Co-Founder**: tech stack decisions, system architecture, AI strategy, engineering-team leadership, vendor evaluation, and roadmap ownership — on top of **2+ years specialized** hands-on experience in LLM/AI applications, **AI agents development for business automation**, **AI voice calling agents** (inbound/outbound call automation), and **MCP server/tools development**: OpenAI GPT-4o, Gemini, Claude, OpenAI Agents SDK, LangGraph, LangChain, Model Context Protocol (MCP), RAG pipelines, vector databases, and autonomous multi-agent systems.
 
 ```
-🏆  Role        →  Fractional CTO · Lead Full-Stack Engineer @ remote work with startups
+🏆  Role        →  Fractional CTO · Lead Full-Stack Engineer — Remote, with Startups Worldwide
 🧭  CTO Scope   →  Tech Strategy · System Architecture · AI Roadmap · Team Leadership · Vendor Evaluation
 🤖  AI Stack    →  OpenAI · Gemini · Claude · AI Agents SDK · LangGraph · CrewAI · RAG · Pinecone
 🎙️  Voice AI    →  Vapi · Retell AI · Bland AI · Twilio · ElevenLabs · Deepgram
@@ -550,10 +550,10 @@ Embed as a **Fractional CTO / Technical Co-Founder** for startups and growing bu
 | 🔧 | **True Full-Stack** | Design → Frontend → Backend → Database → DevOps. Full ownership, zero handoffs |
 | ⚡ | **Performance Obsessed** | Core Web Vitals · Lighthouse 95+ · sub-100ms APIs. Speed is a feature |
 | 🌍 | **Remote-First** | 5+ years async with USA, UK, Canada, UAE, Europe clients. Communication is a skill |
-| 🏆 | **Remote-First Expert** | 5+ years delivering for startups fully remote. Trusted by U.S. clients |
+| 🏆 | **Startup-Trusted** | Proven track record delivering for founders and startups fully remote |
 | 🚀 | **Ships to Production** | Every project in my portfolio is live, deployed, serving real users. No demo-only |
 | 🏢 | **Agency Backing** | AI Agentixz = team-grade results: AI + Web + Mobile + Automation + DevOps in one |
-| 📦 | **9 Core Services** | One partner for all your digital needs — chatbots, AI agents, web, apps, automation, cloud |
+| 📦 | **13 Core Services** | One partner for all your digital needs — chatbots, AI agents, web, apps, automation, cloud, CTO advisory |
 
 ---
 

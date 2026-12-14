@@ -79,11 +79,11 @@
   <rect x="878" y="180" width="2" height="22" rx="1" fill="#818CF8" opacity="0.5"/>
 
   <!-- Eyebrow label -->
-  <rect x="370" y="38" width="160" height="18" rx="4" fill="#00D4FF" opacity="0.08"/>
+  <rect x="290" y="38" width="320" height="18" rx="4" fill="#00D4FF" opacity="0.08"/>
   <text x="450" y="51"
     font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
     font-size="9.5" font-weight="600" fill="#00D4FF" text-anchor="middle"
-    letter-spacing="2.5" opacity="0.9">TURING LEAD ENGINEER · PAKISTAN</text>
+    letter-spacing="2.5" opacity="0.9">FRACTIONAL CTO · REMOTE ENGINEER · PAKISTAN</text>
 
   <!-- Main name -->
   <text x="450" y="103"

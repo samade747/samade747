@@ -1,0 +1,15 @@
+/* TEAM */
+Fractional CTO & Lead Developer: Abdul Samad
+Site/Profile: https://github.com/samade747
+Agency: https://www.aiagentixz.com/
+Contact: samad.e747@gmail.com
+From: Karachi, Pakistan
+
+/* THANKS */
+AI Agentixz clients and collaborators across the USA, UK, Canada, Australia, UAE, and Europe.
+
+/* SITE */
+Last update: 2026/12/19
+Standards: HTML5, Markdown, llms.txt
+Components: Next.js, React, FastAPI, Python, MCP
+Software: VS Code, Claude Code, GitHub Actions

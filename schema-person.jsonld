@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Abdul Samad",
+  "alternateName": ["Samad Developer", "samaddeveloper", "samade747"],
+  "jobTitle": ["Fractional CTO", "Senior Full-Stack Developer", "AI Agent Developer"],
+  "description": "Fractional CTO, Senior Full-Stack Developer, and AI Agent Developer based in Karachi, Pakistan. Founder & CTO of AI Agentixz. Builds production AI agents, agentic multi-agent systems, AI voice calling agents, and MCP (Model Context Protocol) servers/tools.",
+  "url": "https://github.com/samade747",
+  "image": "https://raw.githubusercontent.com/samade747/samade747/main/assets/banner.svg",
+  "email": "mailto:samad.e747@gmail.com",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "AI Agentixz",
+    "url": "https://www.aiagentixz.com/"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Karachi",
+    "addressCountry": "PK"
+  },
+  "knowsAbout": [
+    "AI Agent Development",
+    "Agentic AI Systems",
+    "AI Voice Calling Agents",
+    "Model Context Protocol (MCP)",
+    "Retrieval-Augmented Generation (RAG)",
+    "LangGraph",
+    "OpenAI Agents SDK",
+    "Full-Stack Web Development",
+    "Next.js",
+    "React",
+    "Node.js",
+    "Python",
+    "DevOps",
+    "Fractional CTO Advisory",
+    "SEO",
+    "Generative Engine Optimization (GEO)"
+  ],
+  "sameAs": [
+    "https://github.com/samade747",
+    "https://www.linkedin.com/in/samaddeveloper-aiagents-developer/",
+    "https://www.upwork.com/freelancers/~013ca939a5fad1c365",
+    "https://twitter.com/samaddeveloper",
+    "https://www.aiagentixz.com/",
+    "https://www.aicodeshub.com/",
+    "https://5th-class-assignment-7th-october-my-portfolio-website-v9j2.vercel.app/"
+  ]
+}
